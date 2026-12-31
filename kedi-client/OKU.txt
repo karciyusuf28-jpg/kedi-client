@@ -1,0 +1,25 @@
+KEDİ CLIENT (Minecraft Java 1.21.1, Fabric)
+
+DERLEME (bir kez)
+1. Java 21 (JDK) kur: https://adoptium.net
+2. Zip'i klasöre çıkart.
+3. Windows: DERLE.bat'a çift tıkla. Mac/Linux: ./gradlew build
+   İlk seferde internetten dosya indirir, birkaç dakika sürebilir.
+
+KURMA
+1. Fabric Loader'ı 1.21.1 için kur: https://fabricmc.net/use/installer/
+2. Fabric API'nin 1.21.1 sürümünü indir: https://modrinth.com/mod/fabric-api
+3. Fabric API jar'ı ve build/libs/kedi-client-1.0.0.jar dosyasını .minecraft/mods içine koy.
+4. Launcher'da Fabric 1.21.1 profilini aç.
+
+TUŞLAR
+Sağ Shift: Kedi menüsü
+C (basılı tut): Zoom
+
+TEST LİSTESİ
+[ ] Kedi giriş ekranı geliyor
+[ ] Sağ Shift menüyü açıyor, açılış/kapanış sesi çıkıyor
+[ ] Set canı ve can göstergesi görünüyor
+[ ] PvP modu: CPS, tuşlar, rakibin canı
+[ ] FPS modu açılıp kapanınca video ayarları geri geliyor
+[ ] Fullbright, dünya rengi, ekran karartma, arka plan rengi
